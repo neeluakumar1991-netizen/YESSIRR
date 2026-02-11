@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Demon Slayer Ultimate Database</title>
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle, #000428, #004e92);
+    color:white;
+}
+header{
+    background:black;
+    padding:20px;
+    text-align:center;
+    font-size:32px;
+    color:cyan;
+    text-shadow:0 0 10px cyan;
+}
+section{
+    padding:20px;
+}
+h2{
+    color:orange;
+    text-shadow:0 0 10px orange;
+}
+.card{
+    background:rgba(0,0,0,0.7);
+    padding:15px;
+    margin:10px 0;
+    border-radius:10px;
+    box-shadow:0 0 10px red;
+}
+button{
+    padding:8px 15px;
+    background:cyan;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+.details{
+    display:none;
+    margin-top:10px;
+}
+footer{
+    background:black;
+    text-align:center;
+    padding:10px;
+    color:gray;
+}
+</style>
+
+<script>
+function toggle(id){
+    let x = document.getElementById(id);
+    if(x.style.display==="none"){
+        x.style.display="block";
+    }else{
+        x.style.display="none";
+    }
+}
+</script>
+</head>
+
+<body>
+
+<header>🔥 Demon Slayer Ultimate Website 🔥</header>
+
+<section>
+<h2>Main Characters</h2>
+
+<div class="card">
+<button onclick="toggle('tanjiro')">Tanjiro Kamado</button>
+<div id="tanjiro" class="details">
+Breathing Style: Water + Sun  
+Sword: Black Nichirin Blade  
+Role: Main Hero
+</div>
+</div>
+
+<div class="card">
+<button onclick="toggle('nezuko')">Nezuko Kamado</button>
+<div id="nezuko" class="details">
+Demon with human heart  
+Blood Demon Art: Exploding Blood  
+No sword
+</div>
+</div>
+
+<div class="card">
+<button onclick="toggle('zenitsu')">Zenitsu Agatsuma</button>
+<div id="zenitsu" class="details">
+Breathing: Thunder  
+Sword: Yellow Nichirin Blade  
+Technique: Thunderclap and Flash
+</div>
+</div>
+
+<div class="card">
+<button onclick="toggle('inosuke')">Inosuke Hashibira</button>
+<div id="inosuke" class="details">
+Breathing: Beast  
+Sword: Dual serrated Nichirin swords  
+Wild fighter
+</div>
+</div>
+
+</section>
+
+<section>
+<h2>Hashira (Side Characters)</h2>
+
+<div class="card">Giyu Tomioka – Water – Blue Nichirin Sword</div>
+<div class="card">Rengoku – Flame – Red Nichirin Sword</div>
+<div class="card">Shinobu – Insect – Poison Blade</div>
+<div class="card">Tengen Uzui – Sound – Dual Cleavers</div>
+<div class="card">Muichiro – Mist – Light Blue Sword</div>
+<div class="card">Mitsuri – Love – Flexible Sword</div>
+<div class="card">Obanai – Serpent – Curved Sword</div>
+<div class="card">Gyomei – Stone – Axe & Flail</div>
+<div class="card">Sanemi – Wind – Green Sword</div>
+
+</section>
+
+<section>
+<h2>Main Villains (Demons)</h2>
+
+<div class="card">Muzan Kibutsuji – Demon King</div>
+<div class="card">Upper Moon 1: Kokushibo – Moon Breathing Sword</div>
+<div class="card">Upper Moon 2: Doma – Ice Blood Demon Art</div>
+<div class="card">Upper Moon 3: Akaza – Martial Demon</div>
+<div class="card">Upper Moon 4: Hantengu</div>
+<div class="card">Upper Moon 5: Gyokko</div>
+<div class="card">Upper Moon 6: Daki & Gyutaro</div>
+
+</section>
+
+<section>
+<h2>Side Villains</h2>
+
+<div class="card">Rui – Spider Demon</div>
+<div class="card">Enmu – Train Demon</div>
+<div class="card">Kaigaku – Thunder Demon</div>
+<div class="card">Nakime – Biwa Demon</div>
+<div class="card">Swamp Demon</div>
+<div class="card">Hand Demon</div>
+
+</section>
+
+<section>
+<h2>All Swords (Nichirin Blades)</h2>
+
+<div class="card">Black Sword – Tanjiro</div>
+<div class="card">Blue Sword – Giyu</div>
+<div class="card">Red Sword – Rengoku</div>
+<div class="card">Yellow Sword – Zenitsu</div>
+<div class="card">Dual Serrated Swords – Inosuke</div>
+<div class="card">Poison Needle Sword – Shinobu</div>
+<div class="card">Love Whip Sword – Mitsuri</div>
+<div class="card">Sound Cleavers – Tengen</div>
+<div class="card">Stone Axe & Flail – Gyomei</div>
+<div class="card">Mist Sword – Muichiro</div>
+<div class="card">Moon Sword – Kokushibo</div>
+
+</section>
+
+<footer>
+⚔️ Demon Slayer Fan Website | Made with HTML ⚔️
+</footer>
+
+</body>
+</html>
